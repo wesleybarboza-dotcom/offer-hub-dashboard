@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T22:36:23.403117Z",
+  "updatedAt": "2026-12-03T22:41:23.553034Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "HEALTHY",
-      "offerCount": 446
+      "offerCount": 447
     },
     {
       "name": "Loot",
@@ -53,7 +53,7 @@
       "store": "KaBuM!",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 20
+      "offerCount": 22
     },
     {
       "store": "Lenovo",
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 14100.86,
+    "p50": 14198.52,
     "p95": 17878.07
   },
   "delivery": {
-    "confirmed": 71,
+    "confirmed": 73,
     "duplicatesBlocked": 0
   }
 }
