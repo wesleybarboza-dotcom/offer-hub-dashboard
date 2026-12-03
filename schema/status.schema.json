@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wesleybarboza-dotcom.github.io/offer-hub-dashboard/schema/status.schema.json",
+  "title": "Offer Hub public status",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "updatedAt",
+    "summary",
+    "modes",
+    "sources",
+    "affiliates",
+    "latencyMs",
+    "delivery"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["health", "title", "message"],
+      "properties": {
+        "health": { "$ref": "#/$defs/health" },
+        "title": { "type": "string", "maxLength": 120 },
+        "message": { "type": "string", "maxLength": 240 }
+      }
+    },
+    "modes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "health", "offerCount"],
+        "properties": {
+          "name": { "enum": ["Luly", "Loot"] },
+          "health": { "$ref": "#/$defs/health" },
+          "offerCount": { "$ref": "#/$defs/count" }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["store", "source", "health", "offerCount"],
+        "properties": {
+          "store": { "$ref": "#/$defs/name" },
+          "source": { "$ref": "#/$defs/name" },
+          "health": { "$ref": "#/$defs/health" },
+          "offerCount": { "$ref": "#/$defs/count" }
+        }
+      }
+    },
+    "affiliates": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["store", "status"],
+        "properties": {
+          "store": { "$ref": "#/$defs/name" },
+          "status": { "enum": ["configured", "pending", "not_configured"] }
+        }
+      }
+    },
+    "latencyMs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["p50", "p95"],
+      "properties": {
+        "p50": { "$ref": "#/$defs/nullableMetric" },
+        "p95": { "$ref": "#/$defs/nullableMetric" }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["confirmed", "duplicatesBlocked"],
+      "properties": {
+        "confirmed": { "$ref": "#/$defs/count" },
+        "duplicatesBlocked": { "$ref": "#/$defs/count" }
+      }
+    }
+  },
+  "$defs": {
+    "health": { "enum": ["HEALTHY", "STALE", "PROBE_ONLY"] },
+    "count": { "type": "integer", "minimum": 0 },
+    "nullableMetric": {
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "type": "null" }
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[^:/\\\\]+$"
+    }
+  }
+}

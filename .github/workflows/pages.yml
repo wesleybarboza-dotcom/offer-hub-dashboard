@@ -1,0 +1,58 @@
+name: Publicar painel
+
+on:
+  push:
+    branches: [main]
+  repository_dispatch:
+    types: [offer-hub-status]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Aplicar snapshot recebido
+        if: github.event_name == 'repository_dispatch'
+        env:
+          STATUS_B64: ${{ github.event.client_payload.status_b64 }}
+        run: |
+          test -n "$STATUS_B64"
+          test "${#STATUS_B64}" -le 65536
+          printf '%s' "$STATUS_B64" | base64 --decode > data/status.json
+
+      - name: Validar schema e campos sensíveis
+        run: npm test && npm run validate
+
+      - name: Preparar Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar artefato
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: validate
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

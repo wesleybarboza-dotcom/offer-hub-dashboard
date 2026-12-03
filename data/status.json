@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03T17:52:10Z",
+  "summary": {
+    "health": "STALE",
+    "title": "Aguardando a primeira atualização segura",
+    "message": "O painel está publicado, mas ainda não recebeu um snapshot sanitizado da operação."
+  },
+  "modes": [
+    {
+      "name": "Luly",
+      "health": "PROBE_ONLY",
+      "offerCount": 0
+    },
+    {
+      "name": "Loot",
+      "health": "PROBE_ONLY",
+      "offerCount": 0
+    }
+  ],
+  "sources": [],
+  "affiliates": [],
+  "latencyMs": {
+    "p50": null,
+    "p95": null
+  },
+  "delivery": {
+    "confirmed": 0,
+    "duplicatesBlocked": 0
+  }
+}

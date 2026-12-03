@@ -1,0 +1,13 @@
+{
+  "name": "offer-hub-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test && python -m unittest discover -s tests -p \"test_*.py\"",
+    "validate": "node scripts/validate-status.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

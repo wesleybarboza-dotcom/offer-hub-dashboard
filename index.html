@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Painel público e sanitizado de saúde do Offer Hub.">
+    <meta name="theme-color" content="#07140f">
+    <title>Offer Hub — Status público</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script type="module" src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Status público</p>
+        <h1>Offer Hub</h1>
+      </div>
+      <div class="update" aria-live="polite">
+        <span>Última atualização</span>
+        <time id="last-updated">Carregando…</time>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="status-title">
+        <div>
+          <p class="eyebrow">Visão geral</p>
+          <h2 id="status-title">Carregando status…</h2>
+          <p id="status-message" class="hero-copy"></p>
+        </div>
+        <span id="overall-badge" class="badge badge-neutral">Aguardando</span>
+      </section>
+
+      <section aria-labelledby="metrics-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Operação</p>
+            <h2 id="metrics-title">Indicadores seguros</h2>
+          </div>
+          <p>Somente totais e métricas agregadas, sem dados de usuários ou operação interna.</p>
+        </div>
+        <div id="metrics" class="metric-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="split-grid" aria-label="Detalhes públicos">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Coleta</p>
+              <h2>Modos</h2>
+            </div>
+          </div>
+          <div id="modes" class="status-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Integrações</p>
+              <h2>Afiliados</h2>
+            </div>
+          </div>
+          <div id="affiliates" class="status-list"></div>
+        </article>
+      </section>
+
+      <section class="panel" aria-labelledby="sources-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Catálogo</p>
+            <h2 id="sources-title">Ofertas por loja e fonte</h2>
+          </div>
+          <p>Contagens agregadas do último ciclo publicado.</p>
+        </div>
+        <div id="sources" class="source-grid"></div>
+      </section>
+
+      <section class="panel glossary" aria-labelledby="glossary-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Entenda</p>
+            <h2 id="glossary-title">O que cada status significa</h2>
+          </div>
+        </div>
+        <dl>
+          <div><dt>HEALTHY</dt><dd>Atualização recente e processamento dentro do esperado.</dd></div>
+          <div><dt>STALE</dt><dd>Os dados não foram renovados no intervalo esperado.</dd></div>
+          <div><dt>PROBE_ONLY</dt><dd>A fonte está em observação, sem coleta completa de ofertas.</dd></div>
+          <div><dt>configured</dt><dd>A integração de afiliado está pronta, sem revelar códigos ou identificadores.</dd></div>
+          <div><dt>pending</dt><dd>A configuração ainda está em andamento.</dd></div>
+          <div><dt>not_configured</dt><dd>Nenhuma configuração de afiliado foi informada.</dd></div>
+        </dl>
+      </section>
+
+      <div id="error" class="error" role="alert" hidden>
+        Não foi possível carregar o status público. Tente novamente mais tarde.
+      </div>
+    </main>
+
+    <footer>
+      <p>Este painel é somente leitura e publica exclusivamente dados agregados e sanitizados.</p>
+    </footer>
+  </body>
+</html>
