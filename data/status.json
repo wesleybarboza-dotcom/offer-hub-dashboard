@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:21:19.846554Z",
+  "updatedAt": "2026-12-03T21:31:19.562265Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -255,7 +255,7 @@
     "p95": 17878.07
   },
   "delivery": {
-    "confirmed": 45,
+    "confirmed": 47,
     "duplicatesBlocked": 0
   }
 }
