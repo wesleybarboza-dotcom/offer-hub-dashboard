@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:51:15.509770Z",
+  "updatedAt": "2026-12-03T20:56:17.301753Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 14070.64,
+    "p50": 13595.84,
     "p95": 17878.07
   },
   "delivery": {
-    "confirmed": 35,
+    "confirmed": 37,
     "duplicatesBlocked": 0
   }
 }
