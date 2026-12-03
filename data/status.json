@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:46:16.866958Z",
+  "updatedAt": "2026-12-03T20:51:15.509770Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -28,7 +28,7 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "HEALTHY",
+      "health": "STALE",
       "offerCount": 118
     },
     {
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 13272.36,
+    "p50": 14070.64,
     "p95": 17878.07
   },
   "delivery": {
-    "confirmed": 33,
+    "confirmed": 35,
     "duplicatesBlocked": 0
   }
 }
