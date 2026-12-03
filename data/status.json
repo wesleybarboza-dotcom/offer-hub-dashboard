@@ -1,31 +1,261 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:52:10Z",
+  "updatedAt": "2026-12-03T18:31:05.145372Z",
   "summary": {
-    "health": "STALE",
-    "title": "Aguardando a primeira atualização segura",
-    "message": "O painel está publicado, mas ainda não recebeu um snapshot sanitizado da operação."
+    "health": "HEALTHY",
+    "title": "Operação atualizada",
+    "message": "Os agregados públicos mais recentes foram processados normalmente."
   },
   "modes": [
     {
       "name": "Luly",
+      "health": "HEALTHY",
+      "offerCount": 455
+    },
+    {
+      "name": "Loot",
+      "health": "HEALTHY",
+      "offerCount": 99
+    }
+  ],
+  "sources": [
+    {
+      "store": "AliExpress",
+      "source": "Integração do projeto",
+      "health": "HEALTHY",
+      "offerCount": 234
+    },
+    {
+      "store": "Amazon",
+      "source": "Feed público",
+      "health": "HEALTHY",
+      "offerCount": 114
+    },
+    {
+      "store": "Casas Bahia",
+      "source": "Feed público",
+      "health": "STALE",
+      "offerCount": 1
+    },
+    {
+      "store": "Dell",
+      "source": "Feed público",
+      "health": "HEALTHY",
+      "offerCount": 0
+    },
+    {
+      "store": "Fast Shop",
+      "source": "Feed público",
+      "health": "HEALTHY",
+      "offerCount": 4
+    },
+    {
+      "store": "KaBuM!",
+      "source": "Feed público",
+      "health": "STALE",
+      "offerCount": 29
+    },
+    {
+      "store": "Lenovo",
+      "source": "Feed público",
+      "health": "STALE",
+      "offerCount": 0
+    },
+    {
+      "store": "Magalu",
+      "source": "Adaptador do projeto",
+      "health": "STALE",
+      "offerCount": 89
+    },
+    {
+      "store": "Mercado Livre",
+      "source": "Integração do projeto",
+      "health": "HEALTHY",
+      "offerCount": 2
+    },
+    {
+      "store": "Netshoes",
+      "source": "Sondagem pública",
       "health": "PROBE_ONLY",
       "offerCount": 0
     },
     {
-      "name": "Loot",
+      "store": "Pichau",
+      "source": "Feed público",
+      "health": "STALE",
+      "offerCount": 1
+    },
+    {
+      "store": "Samsung",
+      "source": "Feed público",
+      "health": "HEALTHY",
+      "offerCount": 2
+    },
+    {
+      "store": "Shein",
+      "source": "Sondagem pública",
       "health": "PROBE_ONLY",
+      "offerCount": 0
+    },
+    {
+      "store": "Loja",
+      "source": "Catálogo importado",
+      "health": "STALE",
+      "offerCount": 0
+    },
+    {
+      "store": "Shopee",
+      "source": "Integração do projeto",
+      "health": "HEALTHY",
+      "offerCount": 119
+    },
+    {
+      "store": "Site",
+      "source": "Catálogo importado",
+      "health": "STALE",
+      "offerCount": 0
+    },
+    {
+      "store": "Terabyte",
+      "source": "Feed público",
+      "health": "STALE",
+      "offerCount": 1
+    },
+    {
+      "store": "Terabyte Shop",
+      "source": "Catálogo importado",
+      "health": "STALE",
       "offerCount": 0
     }
   ],
-  "sources": [],
-  "affiliates": [],
+  "affiliates": [
+    {
+      "store": "AliExpress — Loot",
+      "status": "configured"
+    },
+    {
+      "store": "AliExpress — Luly",
+      "status": "configured"
+    },
+    {
+      "store": "Amazon — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Amazon — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Casas Bahia — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Casas Bahia — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Dell — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Dell — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Fast Shop — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Fast Shop — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "KaBuM! — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "KaBuM! — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Lenovo — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Lenovo — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Magalu — Loot",
+      "status": "configured"
+    },
+    {
+      "store": "Magalu — Luly",
+      "status": "configured"
+    },
+    {
+      "store": "Mercado Livre — Loot",
+      "status": "pending"
+    },
+    {
+      "store": "Mercado Livre — Luly",
+      "status": "pending"
+    },
+    {
+      "store": "Netshoes — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Netshoes — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Pichau — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Pichau — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Samsung — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Samsung — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Shein — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Shein — Luly",
+      "status": "not_configured"
+    },
+    {
+      "store": "Shopee — Loot",
+      "status": "configured"
+    },
+    {
+      "store": "Shopee — Luly",
+      "status": "configured"
+    },
+    {
+      "store": "Terabyte — Loot",
+      "status": "not_configured"
+    },
+    {
+      "store": "Terabyte — Luly",
+      "status": "not_configured"
+    }
+  ],
   "latencyMs": {
-    "p50": null,
-    "p95": null
+    "p50": 14070.64,
+    "p95": 20998.18
   },
   "delivery": {
-    "confirmed": 0,
+    "confirmed": 17,
     "duplicatesBlocked": 0
   }
 }
