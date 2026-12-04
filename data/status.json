@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:11:46.336061Z",
+  "updatedAt": "2026-12-04T03:31:48.959605Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "HEALTHY",
-      "offerCount": 418
+      "offerCount": 423
     },
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 99
+      "offerCount": 100
     }
   ],
   "sources": [
@@ -29,7 +29,7 @@
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 152
+      "offerCount": 154
     },
     {
       "store": "Casas Bahia",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 101
+      "offerCount": 104
     },
     {
       "store": "Site",
@@ -119,7 +119,7 @@
       "store": "Terabyte",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 0
+      "offerCount": 1
     },
     {
       "store": "Terabyte Shop",
