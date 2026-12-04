@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T08:27:09.131541Z",
+  "updatedAt": "2026-12-04T08:47:10.276603Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -23,7 +23,7 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 215
+      "offerCount": 216
     },
     {
       "store": "Amazon",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 71
+      "offerCount": 70
     },
     {
       "store": "Mercado Livre",
