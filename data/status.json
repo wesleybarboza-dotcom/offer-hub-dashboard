@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:42:42.793679Z",
+  "updatedAt": "2026-12-04T16:47:43.053442Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 433
+      "offerCount": 434
     },
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 90
+      "offerCount": 89
     }
   ],
   "sources": [
@@ -28,7 +28,7 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 160
     },
     {
