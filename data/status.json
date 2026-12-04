@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:52:43.239160Z",
+  "updatedAt": "2026-12-04T16:57:43.669628Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 440
+      "offerCount": 441
     },
     {
       "name": "Loot",
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 187
+      "offerCount": 188
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 161
+      "offerCount": 162
     },
     {
       "store": "Casas Bahia",
@@ -71,7 +71,7 @@
       "store": "Mercado Livre",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 3
+      "offerCount": 2
     },
     {
       "store": "Netshoes",
