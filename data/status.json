@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:47:37.516650Z",
+  "updatedAt": "2026-12-04T15:52:37.785967Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -255,7 +255,7 @@
     "p95": 18164.83
   },
   "delivery": {
-    "confirmed": 170,
+    "confirmed": 171,
     "duplicatesBlocked": 0
   }
 }
