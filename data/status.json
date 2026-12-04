@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:31:31.370297Z",
+  "updatedAt": "2026-12-04T00:41:32.278257Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "HEALTHY",
-      "offerCount": 425
+      "offerCount": 423
     },
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 103
+      "offerCount": 102
     }
   ],
   "sources": [
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 221
+      "offerCount": 217
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 137
+      "offerCount": 140
     },
     {
       "store": "Casas Bahia",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 87
+      "offerCount": 86
     },
     {
       "store": "Mercado Livre",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 107
+      "offerCount": 106
     },
     {
       "store": "Site",
@@ -255,7 +255,7 @@
     "p95": 19106.01
   },
   "delivery": {
-    "confirmed": 109,
+    "confirmed": 111,
     "duplicatesBlocked": 0
   }
 }
