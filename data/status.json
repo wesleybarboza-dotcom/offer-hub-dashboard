@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:02:27.477641Z",
+  "updatedAt": "2026-12-04T13:12:28.034523Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 14070.64,
+    "p50": 13866.08,
     "p95": 18164.83
   },
   "delivery": {
-    "confirmed": 164,
+    "confirmed": 165,
     "duplicatesBlocked": 0
   }
 }
