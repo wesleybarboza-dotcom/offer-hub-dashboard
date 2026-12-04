@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:50:18.775114Z",
+  "updatedAt": "2026-12-04T20:55:19.246648Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 461
+      "offerCount": 460
     },
     {
       "name": "Loot",
@@ -53,7 +53,7 @@
       "store": "KaBuM!",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 38
+      "offerCount": 37
     },
     {
       "store": "Lenovo",
