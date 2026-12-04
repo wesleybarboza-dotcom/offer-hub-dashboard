@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:06:28.617629Z",
+  "updatedAt": "2026-12-04T00:11:28.811472Z",
   "summary": {
-    "health": "STALE",
-    "title": "Atualização atrasada",
-    "message": "Os agregados públicos não foram renovados no intervalo esperado."
+    "health": "HEALTHY",
+    "title": "Operação atualizada",
+    "message": "Os agregados públicos mais recentes foram processados normalmente."
   },
   "modes": [
     {
       "name": "Luly",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 434
     },
     {
       "name": "Loot",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 103
     }
   ],
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 14711.22,
+    "p50": 14592.69,
     "p95": 18385.07
   },
   "delivery": {
-    "confirmed": 99,
+    "confirmed": 100,
     "duplicatesBlocked": 0
   }
 }
