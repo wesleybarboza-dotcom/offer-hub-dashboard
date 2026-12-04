@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:45:18.880521Z",
+  "updatedAt": "2026-12-04T20:50:18.775114Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -15,7 +15,7 @@
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 104
+      "offerCount": 105
     }
   ],
   "sources": [
@@ -28,8 +28,8 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "STALE",
-      "offerCount": 162
+      "health": "HEALTHY",
+      "offerCount": 163
     },
     {
       "store": "Casas Bahia",
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 13180.98,
+    "p50": 13168.68,
     "p95": 18164.83
   },
   "delivery": {
-    "confirmed": 176,
+    "confirmed": 177,
     "duplicatesBlocked": 0
   }
 }
