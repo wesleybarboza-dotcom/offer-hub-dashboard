@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T23:35:30.761784Z",
+  "updatedAt": "2026-12-04T23:40:31.312847Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 458
+      "offerCount": 462
     },
     {
       "name": "Loot",
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 191
+      "offerCount": 190
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 159
+      "offerCount": 158
     },
     {
       "store": "Casas Bahia",
@@ -53,7 +53,7 @@
       "store": "KaBuM!",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 35
+      "offerCount": 36
     },
     {
       "store": "Lenovo",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 80
+      "offerCount": 84
     },
     {
       "store": "Mercado Livre",
@@ -255,7 +255,7 @@
     "p95": 17984.28
   },
   "delivery": {
-    "confirmed": 183,
+    "confirmed": 184,
     "duplicatesBlocked": 0
   }
 }
