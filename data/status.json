@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:17:24.996517Z",
+  "updatedAt": "2026-12-04T12:22:24.019314Z",
   "summary": {
     "health": "HEALTHY",
     "title": "Operação atualizada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "HEALTHY",
-      "offerCount": 429
+      "offerCount": 403
     },
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 106
+      "offerCount": 99
     }
   ],
   "sources": [
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 216
+      "offerCount": 201
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 156
+      "offerCount": 152
     },
     {
       "store": "Casas Bahia",
@@ -47,13 +47,13 @@
       "store": "Fast Shop",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 4
+      "offerCount": 2
     },
     {
       "store": "KaBuM!",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 16
+      "offerCount": 15
     },
     {
       "store": "Lenovo",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 66
+      "offerCount": 55
     },
     {
       "store": "Mercado Livre",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 105
+      "offerCount": 100
     },
     {
       "store": "Site",
@@ -251,11 +251,11 @@
     }
   ],
   "latencyMs": {
-    "p50": 14398.33,
+    "p50": 14212.73,
     "p95": 18385.07
   },
   "delivery": {
-    "confirmed": 146,
+    "confirmed": 149,
     "duplicatesBlocked": 0
   }
 }
