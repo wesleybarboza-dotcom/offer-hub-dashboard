@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T03:30:50.164906Z",
+  "updatedAt": "2026-12-05T03:35:50.258959Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 444
+      "offerCount": 445
     },
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 132
+      "offerCount": 131
     }
   ],
   "sources": [
@@ -23,7 +23,7 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 206
+      "offerCount": 205
     },
     {
       "store": "Amazon",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 91
+      "offerCount": 92
     },
     {
       "store": "Mercado Livre",
