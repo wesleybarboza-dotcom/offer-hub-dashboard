@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:05:04.759011Z",
+  "updatedAt": "2026-12-05T22:10:05.074124Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -15,7 +15,7 @@
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 130
+      "offerCount": 129
     }
   ],
   "sources": [
@@ -113,7 +113,7 @@
       "store": "Site",
       "source": "Catálogo importado",
       "health": "STALE",
-      "offerCount": 2
+      "offerCount": 1
     },
     {
       "store": "Terabyte",
