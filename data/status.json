@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:05:34.270227Z",
+  "updatedAt": "2026-12-05T12:10:34.784617Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 397
+      "offerCount": 401
     },
     {
       "name": "Loot",
       "health": "HEALTHY",
-      "offerCount": 133
+      "offerCount": 134
     }
   ],
   "sources": [
@@ -29,7 +29,7 @@
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 127
+      "offerCount": 128
     },
     {
       "store": "Casas Bahia",
@@ -47,7 +47,7 @@
       "store": "Fast Shop",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 1
+      "offerCount": 3
     },
     {
       "store": "KaBuM!",
@@ -255,7 +255,7 @@
     "p95": 17984.28
   },
   "delivery": {
-    "confirmed": 191,
+    "confirmed": 192,
     "duplicatesBlocked": 0
   }
 }
