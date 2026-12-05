@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T10:25:27.528762Z",
+  "updatedAt": "2026-12-05T10:40:28.348794Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -29,7 +29,7 @@
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 143
+      "offerCount": 142
     },
     {
       "store": "Casas Bahia",
@@ -83,7 +83,7 @@
       "store": "Pichau",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 4
+      "offerCount": 5
     },
     {
       "store": "Samsung",
