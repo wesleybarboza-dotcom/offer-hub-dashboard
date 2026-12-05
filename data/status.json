@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:40:04.034366Z",
+  "updatedAt": "2026-12-05T21:50:04.418074Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 295
+      "offerCount": 294
     },
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 131
+      "offerCount": 130
     }
   ],
   "sources": [
@@ -28,8 +28,8 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "STALE",
-      "offerCount": 129
+      "health": "HEALTHY",
+      "offerCount": 128
     },
     {
       "store": "Casas Bahia",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 109
+      "offerCount": 108
     },
     {
       "store": "Site",
