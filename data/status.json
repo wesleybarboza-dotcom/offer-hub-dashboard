@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:10:43.059182Z",
+  "updatedAt": "2026-12-06T08:20:43.660668Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 265
+      "offerCount": 264
     },
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 120
+      "offerCount": 119
     }
   ],
   "sources": [
@@ -23,7 +23,7 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 117
+      "offerCount": 118
     },
     {
       "store": "Amazon",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 56
+      "offerCount": 55
     },
     {
       "store": "Mercado Livre",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 90
+      "offerCount": 89
     },
     {
       "store": "Site",
@@ -119,7 +119,7 @@
       "store": "Terabyte",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 3
+      "offerCount": 2
     },
     {
       "store": "Terabyte Shop",
