@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T11:30:53.308842Z",
+  "updatedAt": "2026-12-07T11:40:54.272833Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 144
+      "offerCount": 143
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 122
+      "offerCount": 123
     },
     {
       "store": "Casas Bahia",
