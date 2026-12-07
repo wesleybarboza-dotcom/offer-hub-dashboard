@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T11:50:54.568309Z",
+  "updatedAt": "2026-12-07T11:55:54.877022Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 213
+      "offerCount": 212
     },
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 129
+      "offerCount": 128
     }
   ],
   "sources": [
@@ -47,7 +47,7 @@
       "store": "Fast Shop",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 4
+      "offerCount": 2
     },
     {
       "store": "KaBuM!",
