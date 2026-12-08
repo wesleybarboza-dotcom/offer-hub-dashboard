@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:10:24.343164Z",
+  "updatedAt": "2026-12-08T15:15:24.539065Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -23,7 +23,7 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 99
+      "offerCount": 98
     },
     {
       "store": "Amazon",
