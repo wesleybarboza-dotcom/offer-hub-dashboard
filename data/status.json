@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:15:18.851300Z",
+  "updatedAt": "2026-12-09T03:20:20.676504Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -15,7 +15,7 @@
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 123
+      "offerCount": 124
     }
   ],
   "sources": [
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 116
+      "offerCount": 118
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 266
+      "offerCount": 265
     },
     {
       "store": "Casas Bahia",
@@ -70,7 +70,7 @@
     {
       "store": "Mercado Livre",
       "source": "Integração do projeto",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 2
     },
     {
