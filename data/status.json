@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:21:24.374605Z",
+  "updatedAt": "2026-12-10T22:26:25.350031Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 324
+      "offerCount": 323
     },
     {
       "name": "Loot",
@@ -29,7 +29,7 @@
       "store": "Amazon",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 198
+      "offerCount": 197
     },
     {
       "store": "Casas Bahia",
@@ -89,7 +89,7 @@
       "store": "Samsung",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 2
+      "offerCount": 3
     },
     {
       "store": "Shein",
@@ -101,7 +101,7 @@
       "store": "Loja",
       "source": "Catálogo importado",
       "health": "STALE",
-      "offerCount": 3
+      "offerCount": 2
     },
     {
       "store": "Shopee",
