@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:35:50.370370Z",
+  "updatedAt": "2026-12-10T19:50:52.273925Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -15,7 +15,7 @@
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 124
+      "offerCount": 125
     }
   ],
   "sources": [
@@ -28,7 +28,7 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "HEALTHY",
+      "health": "STALE",
       "offerCount": 189
     },
     {
@@ -89,7 +89,7 @@
       "store": "Samsung",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 1
+      "offerCount": 2
     },
     {
       "store": "Shein",
