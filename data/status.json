@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T04:05:21.825871Z",
+  "updatedAt": "2026-12-10T04:10:22.058265Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 58
+      "offerCount": 57
     },
     {
       "store": "Mercado Livre",
