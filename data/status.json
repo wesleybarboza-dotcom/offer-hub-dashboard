@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:26:25.350031Z",
+  "updatedAt": "2026-12-10T22:31:26.714179Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -89,7 +89,7 @@
       "store": "Samsung",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 3
+      "offerCount": 2
     },
     {
       "store": "Shein",
@@ -101,7 +101,7 @@
       "store": "Loja",
       "source": "Catálogo importado",
       "health": "STALE",
-      "offerCount": 2
+      "offerCount": 3
     },
     {
       "store": "Shopee",
