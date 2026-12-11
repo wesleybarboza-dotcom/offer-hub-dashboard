@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T02:10:08.865913Z",
+  "updatedAt": "2026-12-11T02:15:18.755987Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,12 +10,12 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 339
+      "offerCount": 338
     },
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 124
+      "offerCount": 122
     }
   ],
   "sources": [
@@ -23,7 +23,7 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 124
+      "offerCount": 122
     },
     {
       "store": "Amazon",
