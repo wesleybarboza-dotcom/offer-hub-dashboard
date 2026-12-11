@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:15:20.254042Z",
+  "updatedAt": "2026-12-11T16:20:21.700566Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -15,7 +15,7 @@
     {
       "name": "Loot",
       "health": "STALE",
-      "offerCount": 83
+      "offerCount": 82
     }
   ],
   "sources": [
@@ -29,7 +29,7 @@
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 179
+      "offerCount": 180
     },
     {
       "store": "Casas Bahia",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 55
+      "offerCount": 54
     },
     {
       "store": "Mercado Livre",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 103
+      "offerCount": 102
     },
     {
       "store": "Site",
