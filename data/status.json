@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:10:43.493822Z",
+  "updatedAt": "2026-12-12T10:20:44.153045Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 384
+      "offerCount": 383
     },
     {
       "name": "Loot",
@@ -28,8 +28,8 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "STALE",
-      "offerCount": 178
+      "health": "HEALTHY",
+      "offerCount": 177
     },
     {
       "store": "Casas Bahia",
