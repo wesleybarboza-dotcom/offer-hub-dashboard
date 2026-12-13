@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T02:31:35.562231Z",
+  "updatedAt": "2026-12-13T02:36:37.799572Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -83,7 +83,7 @@
       "store": "Pichau",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 1
+      "offerCount": 0
     },
     {
       "store": "Samsung",
