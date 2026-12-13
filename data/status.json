@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T20:30:56.300669Z",
+  "updatedAt": "2026-12-13T20:35:56.585148Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 229
+      "offerCount": 228
     },
     {
       "name": "Loot",
