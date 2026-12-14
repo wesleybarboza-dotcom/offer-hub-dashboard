@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T19:08:11.368011Z",
+  "updatedAt": "2026-12-14T19:18:15.410812Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -29,7 +29,7 @@
       "store": "Amazon",
       "source": "Feed público",
       "health": "HEALTHY",
-      "offerCount": 190
+      "offerCount": 191
     },
     {
       "store": "Casas Bahia",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 31
+      "offerCount": 30
     },
     {
       "store": "Mercado Livre",
