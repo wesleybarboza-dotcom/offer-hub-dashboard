@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T10:02:05.527045Z",
+  "updatedAt": "2026-12-15T10:07:05.566547Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -23,13 +23,13 @@
       "store": "AliExpress",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 68
+      "offerCount": 69
     },
     {
       "store": "Amazon",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 141
+      "offerCount": 140
     },
     {
       "store": "Casas Bahia",
@@ -65,13 +65,13 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 25
+      "offerCount": 24
     },
     {
       "store": "Mercado Livre",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 2
+      "offerCount": 3
     },
     {
       "store": "Netshoes",
