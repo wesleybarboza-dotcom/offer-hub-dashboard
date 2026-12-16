@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:26:31.830109Z",
+  "updatedAt": "2026-12-16T12:36:38.963816Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 94
+      "offerCount": 95
     },
     {
       "name": "Loot",
@@ -119,7 +119,7 @@
       "store": "Terabyte",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 0
+      "offerCount": 1
     },
     {
       "store": "Terabyte Shop",
