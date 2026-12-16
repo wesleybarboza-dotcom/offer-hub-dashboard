@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:20:34.910714Z",
+  "updatedAt": "2026-12-16T21:25:34.568775Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 91
+      "offerCount": 92
     },
     {
       "name": "Loot",
@@ -107,7 +107,7 @@
       "store": "Shopee",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 71
+      "offerCount": 72
     },
     {
       "store": "Site",
