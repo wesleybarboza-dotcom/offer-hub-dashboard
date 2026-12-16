@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:45:05.351516Z",
+  "updatedAt": "2026-12-16T14:50:06.590250Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -28,7 +28,7 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 35
     },
     {
@@ -70,7 +70,7 @@
     {
       "store": "Mercado Livre",
       "source": "Integração do projeto",
-      "health": "HEALTHY",
+      "health": "STALE",
       "offerCount": 0
     },
     {
