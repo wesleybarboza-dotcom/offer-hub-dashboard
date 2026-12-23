@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:00:17.242365Z",
+  "updatedAt": "2026-12-23T14:40:20.305797Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -65,7 +65,7 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 9
+      "offerCount": 8
     },
     {
       "store": "Mercado Livre",
@@ -83,7 +83,7 @@
       "store": "Pichau",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 0
+      "offerCount": 1
     },
     {
       "store": "Samsung",
