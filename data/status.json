@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T01:10:07.874424Z",
+  "updatedAt": "2026-12-27T01:20:10.272217Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 96
+      "offerCount": 95
     },
     {
       "name": "Loot",
@@ -28,7 +28,7 @@
     {
       "store": "Amazon",
       "source": "Feed público",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 23
     },
     {
@@ -119,7 +119,7 @@
       "store": "Terabyte",
       "source": "Feed público",
       "health": "STALE",
-      "offerCount": 3
+      "offerCount": 2
     },
     {
       "store": "Terabyte Shop",
