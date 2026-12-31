@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:30:19.615671Z",
+  "updatedAt": "2026-12-31T09:50:20.934252Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 114
+      "offerCount": 115
     },
     {
       "name": "Loot",
@@ -65,12 +65,12 @@
       "store": "Magalu",
       "source": "Adaptador do projeto",
       "health": "STALE",
-      "offerCount": 2
+      "offerCount": 3
     },
     {
       "store": "Mercado Livre",
       "source": "Integração do projeto",
-      "health": "STALE",
+      "health": "HEALTHY",
       "offerCount": 2
     },
     {
