@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T08:20:15.687151Z",
+  "updatedAt": "2027-01-02T08:30:15.658209Z",
   "summary": {
     "health": "STALE",
     "title": "Atualização atrasada",
@@ -10,7 +10,7 @@
     {
       "name": "Luly",
       "health": "STALE",
-      "offerCount": 107
+      "offerCount": 106
     },
     {
       "name": "Loot",
@@ -71,7 +71,7 @@
       "store": "Mercado Livre",
       "source": "Integração do projeto",
       "health": "HEALTHY",
-      "offerCount": 4
+      "offerCount": 3
     },
     {
       "store": "Netshoes",
